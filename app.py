@@ -19,7 +19,7 @@ st.write(""" Este dashboard presenta los resultados del análisis exploratorio r
 """)
 
 # Cargar datos
-df = pd.read_csv('/content/Calidad_del_Aire_en_Colombia_(Promedio_Anual)_20261118.csv')
+df = pd.read_csv('Calidad_del_Aire_en_Colombia_(Promedio_Anual)_20261118.csv')
 st.write("Número de registros:", df.shape[0])
 st.write("Número de columnas:", df.shape[1])
 
